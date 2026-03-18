@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog - AegisTalent</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar fade-up">
+  <div class="logo">AegisTalent</div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="blog.html">Blog</a></li>
+  </ul>
+
+  <button class="btn">Download Brochure</button>
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content fade-up">
+    <h1>Insights & Updates</h1>
+    <p>
+      Stay ahead with the latest trends, insights, and news from the world of talent mobility.
+    </p>
+  </div>
+</section>
+
+<!-- CATEGORY FILTER -->
+<section class="section">
+  <div class="categories fade-up">
+    <button class="cat-btn active" data-category="all">All</button>
+    <button class="cat-btn" data-category="mobility">Talent Mobility</button>
+    <button class="cat-btn" data-category="workforce">Workforce</button>
+    <button class="cat-btn" data-category="industry">Industry Insights</button>
+    <button class="cat-btn" data-category="company">Company News</button>
+  </div>
+</section>
+
+<!-- FEATURED BLOG -->
+<section class="section">
+  <div class="featured card fade-up">
+    <div>
+      <h2>The Future of Global Talent Mobility in 2026</h2>
+      <p>
+        Explore the emerging trends shaping how organizations move and manage talent across borders.
+      </p>
+      <span class="date">Feb 15, 2026</span>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG GRID -->
+<section class="section">
+  <div class="grid-3 blog-grid">
+
+    <div class="card fade-up blog" data-category="workforce">
+      <h3>Building Resilient Distributed Teams</h3>
+      <span>Feb 10, 2026</span>
+    </div>
+
+    <div class="card fade-up blog" data-category="mobility">
+      <h3>Navigating Immigration Compliance</h3>
+      <span>Feb 5, 2026</span>
+    </div>
+
+    <div class="card fade-up blog" data-category="company">
+      <h3>AegisTalent Expands to 5 New Markets</h3>
+      <span>Jan 28, 2026</span>
+    </div>
+
+    <div class="card fade-up blog" data-category="mobility">
+      <h3>The ROI of Employee Relocation Programs</h3>
+      <span>Jan 20, 2026</span>
+    </div>
+
+    <div class="card fade-up blog" data-category="industry">
+      <h3>Digital Transformation in HR</h3>
+      <span>Jan 12, 2026</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer fade-up">
+  <div class="footer-grid">
+
+    <div>
+      <h3>AegisTalent</h3>
+      <p>Empowering global businesses with world-class talent mobility and workforce solutions.</p>
+    </div>
+
+    <div>
+      <h4>Quick Links</h4>
+      <p>Home</p>
+      <p>About Us</p>
+      <p>Contact</p>
+      <p>Blog</p>
+    </div>
+
+    <div>
+      <h4>Services</h4>
+      <p>Talent Mobility</p>
+      <p>Global Workforce Solutions</p>
+      <p>Business Consulting</p>
+    </div>
+
+    <div>
+      <h4>Legal</h4>
+      <p>Cookies Policy</p>
+      <p>Privacy Policy</p>
+      <p>Sitemap</p>
+    </div>
+
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="blog.js"></script>
+</body>
+</html>
